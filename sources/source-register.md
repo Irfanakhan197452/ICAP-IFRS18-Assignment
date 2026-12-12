@@ -27,6 +27,7 @@ The IASB's own text of IFRS 18 is behind a free eIFRS login, which Claude cannot
 | P7 | IFRS 18 Project Summary, April 2024, IFRS Foundation staff (non-authoritative) | https://www.ifrs.org/content/dam/ifrs/project/primary-financial-statements/ifrs-standard/projectsummary-ifrs18-april2024.pdf | pp. 2, 4–15 | Why IFRS 18 was issued; overview of the three sets of requirements; summary of the IAS 7 changes | Verified (background only) |
 | P8 | IASB press release, 9 April 2024, IFRS Foundation | https://www.ifrs.org/news-and-events/news/2024/04/new-ifrs-accounting-standard-will-aid-investor-analysis-of-companies-financial-performance/ | Web page | Why IFRS 18 was issued | Verified |
 | P9 | Basis for Conclusions on IFRS 18, IASB (copy hosted by the NZ External Reporting Board) | https://xrb.govt.nz/dmsdocument/5137 | BC1–BC12; BC414–BC418 | The IASB's reasoning; transition | Partly verified (located, not yet read in detail) |
+| P11 | Compilation of Agenda Decisions, Volume 14 (Nov 2025 – Apr 2026). IFRS Interpretations Committee / IFRS Foundation, May 2026 | https://www.ifrs.org/content/dam/ifrs/supporting-implementation/agenda-decisions/agenda-decision-compilations/compilation-agenda-decisions-vol-14-nov2025-april2026.pdf | p. 9 (the non-income taxes agenda decision is not included because the IASB deferred its decision in May 2026); p. 27 (scope of para 83) | WPPF/WWF classification is not yet settled; para 83 disclosure has no exceptions | Verified (via summary of the PDF) |
 | P10 | Reports of the Boards 2025, Institute of Chartered Accountants of Pakistan (ICAP) | https://icap.org.pk/view/?add=per/icap/annualreports/&file=Reports-of-the-Boards-2025.pdf | pp. 162–163 | Accounting Standards Board recommendation after consultations in Karachi, Lahore and Islamabad; effective date 1 January 2027; Council approval August 2025; recommended to SECP | Verified |
 
 ## Secondary sources (corroboration only)
@@ -41,7 +42,7 @@ The IASB's own text of IFRS 18 is behind a free eIFRS login, which Claude cannot
 | Saher item | Rule | Source |
 |---|---|---|
 | Profit on bank deposits and T-bills (140) | Income from cash and cash equivalents goes to investing (for an entity whose main business is not investing or providing finance) | IFRS 18 para 53(b), B39 |
-| Dividends from listed shares (40) | Investing, as income from assets that earn a return largely independently | IFRS 18 para 53(c), B46–B47 (wording of the main-business condition to be confirmed against para 56) |
+| Dividends from listed shares (40) | Investing, as income from assets that earn a return largely independently | IFRS 18 para 53(c), B46–B47. Checked on 12 Dec 2026: the main-business exception that moves such income to operating is in paras 56 and 58 and does not apply to Saher |
 | Share of profit of associate (75) | Investing | IFRS 18 para 53(a) |
 | Gain on disposal of delivery vehicles (30) | Operating | IFRS 18 B48(a), B49, B60(a) |
 | Interest on running finance and term loan (350) | Financing | IFRS 18 paras 59(a), 60; B50–B52 |
@@ -60,6 +61,8 @@ The IASB's own text of IFRS 18 is behind a free eIFRS login, which Claude cannot
 1. The IASB's own text of IFRS 18 (eIFRS login). The participant will try to download it into `sources/`. Until then, the EU reproduction is cited and the limitation disclosed.
 2. The exact wording of each paragraph quoted in the paper, to be re-checked before use, above all the para 56 condition for dividend income.
 3. The Gazette part and signatory of S.R.O. 2444(I)/2025.
-4. To be added: the IFRIC agenda decisions on IFRS 18 ratified in 2026, including the one on the presentation of non-income taxes (relevant to WPPF and WWF).
+4. Non-income taxes agenda decision: added as P11. Its status after the IASB's deferral in May 2026 has not yet been confirmed.
+7. Early adoption in Pakistan: no early-adoption provision was found in the S.R.O., and no SECP or ICAP statement on it was found.
+8. Paper usage: Draft 1 of `paper/ifrs18-paper.md` (12 Dec 2026) cites P1–P4, P6–P8, P10 and P11. P5 and P9 are not yet cited.
 5. To be checked: ICAP Reports of the Boards 2026, for any later update.
 6. IAS 34 para 61: re-fetch if the paper relies on it.
