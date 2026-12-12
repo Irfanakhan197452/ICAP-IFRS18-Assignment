@@ -17,7 +17,7 @@
 - **When it applies.** IFRS 18 replaces IAS 1 for annual periods beginning on or after 1 January 2027 (IFRS 18, para C1). SECP has adopted it from the same date (SECP, 2025, p. 1). For Saher, the first IFRS 18 year ends on **30 June 2028**. **FY2027, the year now in progress, is the comparative that must be restated.**
 - **Operating profit falls.** On FY2026 figures, operating profit would fall from **Rs 1,845m to Rs 1,665m**, as Rs 180m of bank, T-bill and dividend income moves to the new investing category. Profit before tax (Rs 1,510m) and profit for the year (Rs 1,060m) are unchanged.
 - **EBITDA and the covenant.** EBITDA built on the new operating profit would be **Rs 1,965m, against Rs 2,145m today**. Covenant cover on total finance costs would fall from **5.23x to 4.79x**, still above the 4.0x minimum. Which figure the covenant uses depends on the loan agreement, which we have not seen.
-- **Investor measures may move into the audited notes.** Adjusted profit after tax, and EBITDA if Saher keeps its current definition, are management-defined performance measures (MPMs) only if they meet the IFRS 18 definition: used in public communications outside the financial statements, communicating management's view of performance, and not listed in para 118 (IFRS 18, para 117). Where they meet the definition, these measures must be disclosed in a single note to the financial statements, including interim financial statements where required by IAS 34.
+- **Investor measures may require disclosure in the notes.** Adjusted profit after tax and EBITDA are MPMs only if each measure meets the definition in IFRS 18 paragraph 117: it is used in public communications outside the financial statements, communicates management’s view of an aspect of financial performance, and is not listed in paragraph 118. Where they meet the definition, these measures must be disclosed in a single note to the financial statements, including interim financial statements where required by IAS 34.
 - **Cash flow statement.** Reported operating cash flow would rise by **Rs 220m**, with no change in total cash.
 
 ## 2. Why the IASB issued IFRS 18
@@ -168,7 +168,7 @@ Para C3 requires this reconciliation for **FY2027**. FY2026 figures are used her
 | Cost of sales | (14,400) | – | (14,400) | Operating |
 | Distribution costs | (1,350) | – | (1,350) | Operating |
 | Administrative expenses | (620) | – | (620) | Operating |
-| Other income: as previously presented, made up of scrap sales 100, gain on vehicles 30, interest income 140 and dividend income 40 → *Scrap sales and gain on disposal of vehicles* | 310 | (180) | 130 | Operating |
+| Other income → *Scrap sales and gain on disposal of vehicles* | 310 (scrap 100; vehicle gain 30; interest 140; dividends 40) | (180) | 130 | Operating |
 | Other expenses → *WPPF/WWF and exchange loss* | (95) | – | (95) | Operating |
 | **Operating profit** | **1,845** | **(180)** | **1,665** | |
 | Share of profit of associate | 75 | – | 75 | Investing |
@@ -181,9 +181,7 @@ Para C3 requires this reconciliation for **FY2027**. FY2026 figures are used her
 | Taxation | (450) | – | (450) | Income taxes |
 | **Profit for the year** | **1,060** | **–** | **1,060** | |
 
-The Rs 180m moved out of other income is the Rs 140m of interest income and the Rs 40m of dividend income, both now presented in the investing category. No other line item changes.
-
-**Check.** Reclassifications net to nil (−180 + 140 + 40). Operating 1,665 + investing 255 − financing 410 = 1,510. After tax, profit for the year is 1,060. Both totals agree with the brief.
+**Check.** The Rs 180m moved out of other income is Rs 140m of interest income and Rs 40m of dividend income; both are now investing income. No other line item changes. Reclassifications net to nil (−180 + 140 + 40). Operating 1,665 + investing 255 − financing 410 = 1,510. After tax, profit for the year is 1,060. Both totals agree with the brief.
 
 The proposed new labels in italics apply para B25. The final labels are a management choice.
 
@@ -203,7 +201,7 @@ The proposed new labels in italics apply para B25. The final labels are a manage
 
 | Option | Calculation (FY2026, illustrative, Rs m) | Result | Status under IFRS 18 |
 |---|---|---:|---|
-| **A**: current definition | 1,845 + 300 | 2,145 | Not on the para 118 list. An MPM only if it meets the para 117 definition, including use in public communications outside the financial statements (paras 117, 119); if so, needs the full para 122–123 note |
+| **A**: current definition | 1,845 + 300 | 2,145 | An MPM only if it meets all parts of the para 117 definition; if so, needs the para 122–123 note |
 | **B**: IFRS 18 operating profit + D&A | 1,665 + 300 | 1,965 | Matches the wording of para 118(b), so **not an MPM**, provided that no IAS 36 impairments need excluding **[Judgement]** |
 
 ### 7.2 Covenant: EBITDA at least 4 times finance costs
@@ -222,24 +220,24 @@ We cannot conclude on compliance without the loan agreement. Two points decide i
 - **Headroom at the tightest reading** (EBITDA B, finance costs 410): Rs 325m (1,965 − 4 × 410 = 1,640), about 17% of EBITDA.
 - **Headroom on today's reading** (EBITDA A, finance costs 410): Rs 505m.
 
-IFRS 18 changes how results are presented; it does not itself change Saher's underlying cash flows or cash available to service its debt. But if the loan agreement measures the covenant on reported figures, a lower EBITDA calculated using the new operating-profit basis would narrow measured headroom. In a weaker year that could lead to a covenant breach under the contract, with whatever consequences the agreement provides. Those consequences depend on terms we have not seen, which is why action 2 asks for the loan agreement.
+IFRS 18 changes how results are presented; it does not itself change Saher’s underlying cash flows or cash available to service its debt. If the loan agreement measures the covenant using the new operating-profit basis, lower EBITDA calculated using that basis could narrow covenant headroom; in a weaker year, this could result in a breach. Any contractual consequences depend on the loan terms, which we have not seen.
 
 ### 7.3 Investor briefings
 
-- **EBITDA.** With option B, reported EBITDA falls by Rs 180m with no change in the underlying business, so investors need a bridge in advance. With option A, if the measure meets the MPM definition, the 2,145 figure moves into audited annual and quarterly notes (IFRS 18, para 117; IAS 34, para 16A(m)).
-- **Adjusted profit after tax** is not on the para 118 list. It is an MPM only if Saher uses it in public communications outside the financial statements, such as investor briefings. In that case it is presumed to communicate management's view (paras 117, 119), and the reconciliation below would be required.
+- **EBITDA.** With option B, EBITDA calculated using the new operating-profit basis falls by Rs 180m, with no change in the underlying business, so investors need a bridge in advance. Option A is an MPM only if it meets the para 117 definition; where it does, the MPM disclosures are included in the financial-statement note and in interim financial statements where required by IAS 34 (para 16A(m)).
+- **Adjusted profit after tax** is an MPM only if Saher uses it in public communications outside the financial statements and it meets the other parts of the para 117 definition. If used publicly, it is presumed to communicate management’s view (para 119).
 
 **[Illustrative] Adjusted profit after tax: MPM reconciliation (para 123)**
 
 | Rs m | FY2026 |
 |---|---:|
-| Profit for the year (after tax) | 1,060 |
-| Less: gain on disposal of delivery vehicles (pre-tax) | (30) |
-| Add: income tax charged on the gain (positive if the gain was taxed) | **Required from management; method per para B141** |
+| Profit for the year | 1,060 |
+| Less: gain on disposal of delivery vehicles | (30) |
+| Add: income tax charged on the gain | **Required from management; use the method in para B141** |
 | Non-controlling-interest effect | **To be confirmed (none reported in the brief)** |
-| Adjusted profit after tax | 1,030 + income tax charged on the gain |
+| Adjusted profit after tax | 1,030 + income tax charged on the gain (before any NCI effect) |
 
-*Sign convention.* Profit for the year is after tax, so removing the pre-tax gain of Rs 30m also removes the tax charged on it. That tax is therefore added back. If the gain gave rise to no tax, or to a tax credit, the adjustment would be nil or a deduction. The amount and method must come from management's tax computation (para B141). This paper does not estimate it.
+Because profit for the year is after tax, removing the pre-tax gain also removes the income tax expense charged on that gain. Add that tax expense back (if there is no tax on the gain, the adjustment is nil; if the gain generated a tax credit, deduct the credit). Use management’s tax computation; do not estimate a tax amount. Confirm any related non-controlling-interest effect.
 
 ### 7.4 Cash flows
 
