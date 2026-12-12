@@ -2,7 +2,7 @@
 
 **Prepared for:** Chief Financial Officer, Saher Distributors Limited
 **Subject:** What IFRS 18 *Presentation and Disclosure in Financial Statements* changes, and what it means for Saher
-**Status:** Draft 2, for review · 12 December 2026
+**Status:** Draft 3 (final improvement round), for review · 13 December 2026
 
 > **Company figures.** Saher is fictional, and every figure comes from the ICAP assignment brief (pp. 5–7). The restatement uses FY2026 (the year ended 30 June 2026) as an **illustration only**. These are not the FY2027 comparative figures Saher will publish.
 >
@@ -14,7 +14,7 @@
 
 ## 1. Executive summary
 
-- **When it applies.** IFRS 18 replaces IAS 1 for annual periods beginning on or after 1 January 2027 (IFRS 18, para C1). SECP has adopted it from the same date (SECP, 2025, operative para.). For Saher, the first IFRS 18 year ends on **30 June 2028**. **FY2027, the year now in progress, is the comparative that must be restated.**
+- **When it applies.** IFRS 18 replaces IAS 1 for annual periods beginning on or after 1 January 2027 (IFRS 18, para C1). SECP has adopted it from the same date (SECP, 2025, p. 1). For Saher, the first IFRS 18 year ends on **30 June 2028**. **FY2027, the year now in progress, is the comparative that must be restated.**
 - **Operating profit falls.** On FY2026 figures, operating profit would fall from **Rs 1,845m to Rs 1,665m**, as Rs 180m of bank, T-bill and dividend income moves to the new investing category. Profit before tax (Rs 1,510m) and profit for the year (Rs 1,060m) are unchanged.
 - **EBITDA and the covenant.** EBITDA built on the new operating profit would be **Rs 1,965m, against Rs 2,145m today**. Covenant cover on total finance costs would fall from **5.23x to 4.79x**, still above the 4.0x minimum. Which figure the covenant uses depends on the loan agreement, which we have not seen.
 - **Investor measures move into the audited notes.** Adjusted profit after tax, and EBITDA if Saher keeps its current definition, become management-defined performance measures (MPMs) with audited reconciliations. These also appear in the quarterly reports.
@@ -22,7 +22,7 @@
 
 ## 2. Why the IASB issued IFRS 18
 
-Investors raised three problems with IAS 1 (IFRS Foundation, 2024, pp. 3, 6, 10, 14):
+Investors raised three problems with IAS 1 (IFRS Foundation, 2024, pp. 2, 5, 9, 13):
 - Statements of profit or loss varied in structure and content, which made performance hard to compare.
 - Company-specific performance measures were often not explained.
 - Some information was not shown in enough detail, while other information was obscured by too much detail.
@@ -32,7 +32,7 @@ IFRS 18 responds with three sets of requirements:
 2. disclosures about MPMs; and
 3. stronger principles for grouping (aggregating) and splitting (disaggregating) information.
 
-It also makes limited amendments to IAS 7. Unchanged IAS 1 requirements were carried into IFRS 18, and some moved to IAS 8 and IFRS 7 (IFRS Foundation, 2024, pp. 2, 15).
+It also makes limited amendments to IAS 7. Unchanged IAS 1 requirements were carried into IFRS 18, and some moved to IAS 8 and IFRS 7 (IFRS Foundation, 2024, pp. 2, 14).
 
 ## 3. Effective date, transition and status in Pakistan
 
@@ -50,8 +50,8 @@ It also makes limited amendments to IAS 7. Unchanged IAS 1 requirements were car
 ### 3.2 Pakistan
 
 - **ICAP** **[Fact]**. ICAP's Accounting Standards Board held consultations in Karachi, Lahore and Islamabad. It then recommended adopting IFRS 18 from 1 January 2027. The ICAP Council approved this in August 2025 and recommended the standard to SECP (ICAP, 2025, pp. 162–163).
-- **SECP** **[Requirement]**. S.R.O. 2444(I)/2025, dated 12 December 2025, was issued under section 510 read with section 225(1) of the Companies Act, 2017. It partly modifies S.R.O. 633(I)/2014 and replaces IAS 1 with IFRS 18 and IFRS 19 for annual reporting periods beginning on or after 1 January 2027 (SECP, 2025, operative para.).
-- **IFRS 19.** Its proviso limits IFRS 19 to certain unlisted subsidiaries (SECP, 2025, proviso), so it does not concern Saher.
+- **SECP** **[Requirement]**. S.R.O. 2444(I)/2025, dated 12 December 2025, was issued under section 510 read with section 225(1) of the Companies Act, 2017. It partly modifies S.R.O. 633(I)/2014 and replaces IAS 1 with IFRS 18 and IFRS 19 for annual reporting periods beginning on or after 1 January 2027 (SECP, 2025, p. 1).
+- **IFRS 19.** Its proviso limits IFRS 19 to certain unlisted subsidiaries (SECP, 2025, p. 1), so it does not concern Saher.
 
 **[Judgement] Early adoption is unresolved.** IFRS 18 permits earlier application (para C1), but the S.R.O. contains no provision on it, and we found no SECP or ICAP statement on it. The S.R.O. governs adoption in Pakistan, so early adoption should not be assumed to be available. This paper makes no recommendation on it (section 8).
 
@@ -62,7 +62,7 @@ Saher's year ends on 30 June (assignment brief, p. 6). Its first annual period b
 | Period | Role | Basis |
 |---|---|---|
 | FY2027 (1 Jul 2026 – 30 Jun 2027), **in progress now** | Restated comparative; reconciled line by line | IFRS 18, paras C2–C3 |
-| **FY2028 (1 Jul 2027 – 30 Jun 2028)** | First IFRS 18 annual period | IFRS 18, para C1; SECP, 2025, operative para. |
+| **FY2028 (1 Jul 2027 – 30 Jun 2028)** | First IFRS 18 annual period | IFRS 18, para C1; SECP, 2025, p. 1 |
 | Q1 FY2028 (quarter to 30 Sep 2027) | First IFRS 18 interim report; comparative Q1 FY2027 restated and reconciled | IFRS 18, paras C4–C5; IAS 34, paras 16A(m), 61 |
 
 **[Judgement]** Every FY2027 transaction will later be presented in IFRS 18 categories, quarter by quarter. Capturing the categories in the ledger now avoids a manual restatement in 2027.
@@ -140,15 +140,21 @@ These amendments apply when IFRS 18 is applied (IAS 7, para 64).
 | Scrap sales | 100 | Operating | Para 52 |
 | Gain on disposal of delivery vehicles | 30 | Operating | Paras B48(a), B60(a) |
 | WPPF and WWF | (70) | Operating **[Judgement]** | Para 52; see note below |
-| Exchange loss on foreign supplier payable | (25) | Operating | Paras B65–B66 |
+| Exchange loss on foreign supplier payable | (25) | Operating | Para B65 (follows the purchase it arose on) |
 | Profit on bank deposits and T-bills | 140 | Investing | Para 53(b), B39; para 53(c) for any T-bills that are not cash equivalents |
 | Dividends from listed shares | 40 | Investing | Para 53(c), B46–B47 |
 | Share of profit of associate | 75 | Investing | Para 53(a) |
 | Interest on running finance and term loan | (350) | Financing | Paras 59(a), 60, B51–B52 |
-| Interest on lease liabilities | (60) | Financing | Para 61, B53(c), B54(c) |
+| Interest on lease liabilities | (60) | Financing | Paras 59(b), 61; B54(c) |
 | Taxation | (450) | Income taxes | Para 47 |
 
-**Note on WPPF and WWF [Judgement].** An Interpretations Committee agenda decision on taxes and charges that are not income taxes was finalised in March 2026. The IASB deferred its decision on objecting in May 2026, so the agenda decision is not yet in force (IFRS Interpretations Committee, 2026, p. 9). We use the residual rule, operating, pending that outcome.
+**Note on WPPF and WWF [Judgement].** Under IFRS 18 as issued, charges that are not income taxes fall into the residual operating category (para 52).
+
+The position is still being finalised:
+- In March 2026 the Interpretations Committee finalised an agenda decision on such charges. In May 2026 the IASB deferred its decision on whether to object (IFRS Interpretations Committee, 2026, p. 9; IASB, 2026a, section on non-income tax charges).
+- In December 2026 the IASB published Exposure Draft ED/2026/2, with comments due by 9 April 2027 (IASB, 2026b, p. 1). It proposes that tax charges imposed by a government as a **direct substitute** for income taxes be classified in the income taxes category (proposed para 67A). This would apply only where legislation lets the entity pay either the charge or an income tax (proposed para B59A(a)). Charges levied in addition to income tax are excluded (IASB, 2026b, pp. 9, 11, 17).
+
+The brief gives no indication that WPPF or WWF is paid instead of income tax. We therefore classify both as operating, and expect them to stay there even if the proposal is finalised. Management should confirm the legal basis of both charges.
 
 ### 6.2 Line-by-line reconciliation in the form required by IFRS 18 para C3
 
@@ -263,7 +269,7 @@ Owners and dates are proposals for your decision **[Judgement]**.
 | 4 | Decide the EBITDA definition (A or B) and whether to keep Adjusted profit after tax | CFO, with audit committee approval | 31 Mar 2027 | Section 7.1; MPM consequences |
 | 5 | Draft the MPM note, choose the tax-effect method (B141) and confirm NCI | Financial Controller | 30 Apr 2027 | Paras 122–123 |
 | 6 | Dry-run restatement of Q1–Q3 FY2027 and the C3 reconciliation | Financial Controller | 31 May 2027 | Paras C3, C5 |
-| 7 | Agree the open judgements with the auditors: WPPF/WWF, T-bills, main business activity, labels | CFO and auditors | 31 May 2027 | Sections 5.1, 5.3, 6.1 |
+| 7 | Agree the open judgements with the auditors: WPPF/WWF (including ED/2026/2), T-bills, main business activity, labels. Decide whether to comment on the ED by 9 April 2027 | CFO and auditors | 31 Mar 2027 | Sections 5.1, 5.3, 6.1 |
 | 8 | Redesign the IAS 34 quarterly report template | Financial Controller | 30 Jun 2027 | Paras C4–C5; IAS 34, para 16A(m) |
 | 9 | Brief investors with the profit and EBITDA bridges and the cash flow shift | CFO and Investor Relations | Before Q1 FY2028 results | Section 7.3 |
 
@@ -279,16 +285,18 @@ Owners and dates are proposals for your decision **[Judgement]**.
 | Tax effect of the Rs 30m vehicle gain, and the method used | Adjusted profit after tax reconciliation (7.3) |
 | Whether Saher has non-controlling interests | Para 123 |
 | Whether all T-bills are cash equivalents | Classification (6.1) |
-| Nature of WPPF and WWF charges | Classification (6.1) |
+| Legal basis of WPPF and WWF (are they paid in addition to income tax?) | Classification (6.1); ED/2026/2 |
 | Actual FY2027 quarterly and annual figures | C3 and C5 reconciliations |
 
 ---
 
 ## References
 
-Citation key: (IFRS 18, para x), (IAS 7, para x) and (IAS 34, para x) refer to the text in Commission Regulation (EU) 2026/338. "Operative para." refers to the single unnumbered operative paragraph of the S.R.O.
+Citation key: (IFRS 18, para x), (IAS 7, para x) and (IAS 34, para x) refer to the text in Commission Regulation (EU) 2026/338. The S.R.O. is a single page, cited as p. 1.
 
 - European Commission (2026). *Commission Regulation (EU) 2026/338 of 13 February 2026 amending Regulation (EU) 2023/1803 as regards International Financial Reporting Standard 18* (includes the text of IFRS 18 and the consequential amendments to IAS 7 and IAS 34). Official Journal of the European Union, L series, 16 February 2026. https://eur-lex.europa.eu/eli/reg/2026/338/oj
+- IASB (2026a). *IASB Update, May 2026*. IFRS Foundation. https://www.ifrs.org/news-and-events/updates/iasb/2026/iasb-update-may-2026/
+- IASB (2026b). *Exposure Draft ED/2026/2 Presentation of Tax Charges that Substitute for Income Taxes: Proposed amendments to IFRS 18*. December 2026. https://www.ifrs.org/content/dam/ifrs/project/presentation-of-tax-charges-that-substitute-for-income-taxes/ed-iasb-2026-2-presentation-tax-charges.pdf
 - ICAP (2025). *Reports of the Boards 2025*. Institute of Chartered Accountants of Pakistan. https://icap.org.pk/view/?add=per/icap/annualreports/&file=Reports-of-the-Boards-2025.pdf
 - IFRS Foundation (2024). *Project Summary: IFRS 18 Presentation and Disclosure in Financial Statements*. April 2024. https://www.ifrs.org/content/dam/ifrs/project/primary-financial-statements/ifrs-standard/projectsummary-ifrs18-april2024.pdf
 - IFRS Interpretations Committee (2026). *Compilation of Agenda Decisions, Volume 14 (November 2025 – April 2026)*. IFRS Foundation, May 2026. https://www.ifrs.org/content/dam/ifrs/supporting-implementation/agenda-decisions/agenda-decision-compilations/compilation-agenda-decisions-vol-14-nov2025-april2026.pdf
@@ -297,9 +305,14 @@ Citation key: (IFRS 18, para x), (IAS 7, para x) and (IAS 34, para x) refer to t
 ## Could Not Verify
 
 1. **The IASB's own text of IFRS 18** was not accessed. All standard references are to the EU reproduction.
-2. **The Project Summary's page numbers.** Our tools gave inconsistent page numbers for this PDF, and our workspace cannot open ifrs.org directly. The page numbers cited (pp. 2, 3, 6, 10, 14, 15) should be checked by opening the PDF.
-3. **Wording of the standard.** We confirmed the wording of paras 117, 118(b), 119, 122, 69, 71, C1–C5, IAS 7 paras 18(b), 33A, 34A and 64, and IAS 34 paras 16A(m) and 61 through short extracts. The other paragraphs cited were confirmed by content summaries only.
-4. **The S.R.O.'s Gazette details**, signatory and page count were not visible.
+2. **The Project Summary's page numbers** (pp. 2, 5, 9, 13, 14) were settled in Round 3. A page-by-page reading of the 17-page PDF agreed with the page headings visible in a browser view and with the first reading in Round 1. We could not read the full text of each page ourselves, so a final visual check is advisable.
+3. **Wording of the standard.** We confirmed these paragraphs of the EU text through short verbatim extracts:
+   - IFRS 18 paras 24, 42, 47, 52, 53(a)–(c), 59, 60, 61, 69, 70, 71, 78, 82(a), 83(a), 117, 118(b), 119, 122, B25, B39, B48(a), B54(c), B60(a), C1–C5;
+   - IAS 7 paras 18(b), 33A, 34A and 64;
+   - IAS 34 paras 16A(m) and 61.
+
+   Paras 41, 55–58, 123, B46–B47, B51–B52, B65 and B141 were confirmed through content summaries only.
+4. **The S.R.O.'s Gazette details.** The notification is a single signed page (confirmed in a browser view), but the Gazette part and the signatory's name could not be read.
 5. **Early adoption in Pakistan.** No SECP or ICAP position was found.
-6. **The non-income taxes agenda decision.** Its status after May 2026 is unknown.
+6. **The non-income taxes agenda decision and ED/2026/2.** The agenda decision is still unpublished, the exposure draft's effective date is not set, and whether WPPF and WWF are within its scope has not been confirmed with management.
 7. **Company information** not in the brief: see table 8.2.
