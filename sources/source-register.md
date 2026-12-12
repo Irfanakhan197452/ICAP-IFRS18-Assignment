@@ -1,0 +1,65 @@
+# Source Register: IFRS 18 Transition Paper (Deliverable 1)
+
+**Assignment:** ICAP Agentic AI for Business, Graded Assignment 1, IFRS 18 Transition
+**Company:** Saher Distributors Limited (fictional; all figures from the assignment brief, pp. 5–7)
+**Prepared:** 12 December 2026 · **Status:** Draft for participant review
+
+## Status key
+
+- **Verified**: the official document was opened and the content confirmed.
+- **Partly verified**: the document was opened and the paragraph located, but the exact wording or some details are still to be checked.
+- **Secondary**: used only to corroborate a primary source, never alone.
+
+## Source-text limitation
+
+The IASB's own text of IFRS 18 is behind a free eIFRS login, which Claude cannot use. Until the participant obtains it, paragraph references are taken from the **official EU reproduction of IFRS 18** in Commission Regulation (EU) 2026/338 (OJ L, 16.2.2026). That reproduction uses the IASB's paragraph numbering. The paper will disclose this limitation. Any verbatim quotation must be re-checked against the source before use.
+
+## Primary sources
+
+| # | Source and issuer | Link | Pinpoint | Topic supported | Status |
+|---|---|---|---|---|---|
+| P1 | S.R.O. 2444(I)/2025, 12 December 2025: Adoption of IFRS 18 and IFRS 19. Securities and Exchange Commission of Pakistan (SECP) | https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/ | Single-page notification | Legal adoption in Pakistan; replaces IAS 1 in S.R.O. 633(I)/2014; effective for annual periods beginning on or after 1 January 2027; powers under s.510 read with s.225(1), Companies Act 2017 | Verified (number, date, powers, effect, effective date). Gazette part and signatory not seen; no early-adoption provision found |
+| P2 | IFRS 18 *Presentation and Disclosure in Financial Statements*, IASB (official EU reproduction, Commission Regulation (EU) 2026/338) | https://eur-lex.europa.eu/eli/reg/2026/338/oj | Paras 1, 41–42, 47, 52–54, 59–61, 69–74, 83, 117–123; B39, B46–B49, B50–B55, B60, B65–B68, B141–B142 | Categories; required subtotals; expense-by-nature disclosures; MPMs; grouping and splitting | Partly verified |
+| P3 | IFRS 18 Appendix C, Effective date and transition (same source as P2) | As P2 | C1–C7 | Effective date and early application; retrospective application (IAS 8); reconciliation for the comparative period; IAS 34 first-year requirements | Partly verified |
+| P4 | IAS 7 *Statement of Cash Flows*, as amended by IFRS 18 (same source as P2) | As P2 | IAS 7 paras 18(b), 20, 33A, 34A–34D, 64 | Indirect method starts from operating profit; classification of interest and dividends paid and received; effective date | Partly verified |
+| P5 | IAS 34 *Interim Financial Reporting*, as amended by IFRS 18 (same source as P2) | As P2 | IAS 34 paras 16A(m), 61 and other amended paragraphs | Quarterly reports | Partly verified; para 61 text was cut off |
+| P6 | IFRS 18 standard page, IFRS Foundation | https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements.html | Web page | Issued April 2024; effective 1 January 2027; earlier application permitted; replaces IAS 1 | Verified |
+| P7 | IFRS 18 Project Summary, April 2024, IFRS Foundation staff (non-authoritative) | https://www.ifrs.org/content/dam/ifrs/project/primary-financial-statements/ifrs-standard/projectsummary-ifrs18-april2024.pdf | pp. 2, 4–15 | Why IFRS 18 was issued; overview of the three sets of requirements; summary of the IAS 7 changes | Verified (background only) |
+| P8 | IASB press release, 9 April 2024, IFRS Foundation | https://www.ifrs.org/news-and-events/news/2024/04/new-ifrs-accounting-standard-will-aid-investor-analysis-of-companies-financial-performance/ | Web page | Why IFRS 18 was issued | Verified |
+| P9 | Basis for Conclusions on IFRS 18, IASB (copy hosted by the NZ External Reporting Board) | https://xrb.govt.nz/dmsdocument/5137 | BC1–BC12; BC414–BC418 | The IASB's reasoning; transition | Partly verified (located, not yet read in detail) |
+| P10 | Reports of the Boards 2025, Institute of Chartered Accountants of Pakistan (ICAP) | https://icap.org.pk/view/?add=per/icap/annualreports/&file=Reports-of-the-Boards-2025.pdf | pp. 162–163 | Accounting Standards Board recommendation after consultations in Karachi, Lahore and Islamabad; effective date 1 January 2027; Council approval August 2025; recommended to SECP | Verified |
+
+## Secondary sources (corroboration only)
+
+| # | Source and issuer | Link | Pinpoint | Topic supported | Status |
+|---|---|---|---|---|---|
+| S1 | Accounting and sustainability reporting newsletter Q4 2025, KPMG Taseer Hadi & Co. (Pakistan) | https://assets.kpmg.com/content/dam/kpmgsites/pk/pdf/2026/01/Pakistan_MESAC_Accounting_Newsletter_Q4_2025.pdf.coredownload.inline.pdf | p. 12 | Corroborates P1 | Secondary, verified |
+| S2 | Interim report of a PSX-listed company, quoting S.R.O. 2444(I)/2025 in its accounting policy note | https://dps.psx.com.pk/download/document/281953.pdf | Accounting policy note | Corroborates P1 | Secondary, verified |
+
+## Paragraphs relevant to Saher (exact wording to be confirmed before quoting)
+
+| Saher item | Rule | Source |
+|---|---|---|
+| Profit on bank deposits and T-bills (140) | Income from cash and cash equivalents goes to investing (for an entity whose main business is not investing or providing finance) | IFRS 18 para 53(b), B39 |
+| Dividends from listed shares (40) | Investing, as income from assets that earn a return largely independently | IFRS 18 para 53(c), B46–B47 (wording of the main-business condition to be confirmed against para 56) |
+| Share of profit of associate (75) | Investing | IFRS 18 para 53(a) |
+| Gain on disposal of delivery vehicles (30) | Operating | IFRS 18 B48(a), B49, B60(a) |
+| Interest on running finance and term loan (350) | Financing | IFRS 18 paras 59(a), 60; B50–B52 |
+| Interest on lease liabilities (60) | Financing (a lease liability is an "other" liability) | IFRS 18 para 61; B53(c), B54(c) |
+| Exchange loss on the foreign supplier payable (25) | Follows the category of the underlying item, so operating | IFRS 18 B65–B66, B68 |
+| WPPF and WWF (70) | Operating, as the residual category (check against the IFRIC agenda decision on non-income taxes, item 4 below) | IFRS 18 para 52 |
+| Required subtotals | Operating profit; profit before financing and income taxes; profit | IFRS 18 paras 69–74 |
+| Expenses presented by function | Note disclosing depreciation, amortisation, employee benefits, impairment and inventory write-downs | IFRS 18 para 83 |
+| EBITDA | "Operating profit before depreciation, amortisation and IAS 36 impairments" is listed as not an MPM | IFRS 18 para 118(b) |
+| Adjusted profit after tax | MPM: single note, reconciliation, and tax and NCI effects of each reconciling item | IFRS 18 paras 117, 121–123(d); B141–B142 |
+| Cash flow statement | Indirect method starts from operating profit; interest paid goes to financing; interest and dividends received go to investing; dividends paid go to financing | IAS 7 paras 18(b), 20, 33A, 34A |
+| First year and comparative | Retrospective application; line-by-line reconciliation of the comparative period; interim requirements in the first year | IFRS 18 C1–C6 |
+
+## Unavailable, or needing further verification
+
+1. The IASB's own text of IFRS 18 (eIFRS login). The participant will try to download it into `sources/`. Until then, the EU reproduction is cited and the limitation disclosed.
+2. The exact wording of each paragraph quoted in the paper, to be re-checked before use, above all the para 56 condition for dividend income.
+3. The Gazette part and signatory of S.R.O. 2444(I)/2025.
+4. To be added: the IFRIC agenda decisions on IFRS 18 ratified in 2026, including the one on the presentation of non-income taxes (relevant to WPPF and WWF).
+5. To be checked: ICAP Reports of the Boards 2026, for any later update.
+6. IAS 34 para 61: re-fetch if the paper relies on it.
