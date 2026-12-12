@@ -24,7 +24,7 @@ The IASB's own text of IFRS 18 is behind a free eIFRS login, which Claude cannot
 | P4 | IAS 7 *Statement of Cash Flows*, as amended by IFRS 18 (same source as P2) | As P2 | IAS 7 paras 18(b), 20, 33A, 34A–34D, 64 | Indirect method starts from operating profit; classification of interest and dividends paid and received; effective date | Partly verified |
 | P5 | IAS 34 *Interim Financial Reporting*, as amended by IFRS 18 (same source as P2) | As P2 | IAS 34 paras 16A(m), 61 and other amended paragraphs | Quarterly reports | Partly verified; para 61 text was cut off |
 | P6 | IFRS 18 standard page, IFRS Foundation | https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements.html | Web page | Issued April 2024; effective 1 January 2027; earlier application permitted; replaces IAS 1 | Verified |
-| P7 | IFRS 18 Project Summary, April 2024, IFRS Foundation staff (non-authoritative) | https://www.ifrs.org/content/dam/ifrs/project/primary-financial-statements/ifrs-standard/projectsummary-ifrs18-april2024.pdf | pp. 2, 4–15 | Why IFRS 18 was issued; overview of the three sets of requirements; summary of the IAS 7 changes | Verified (background only) |
+| P7 | IFRS 18 Project Summary, April 2024, IFRS Foundation staff (non-authoritative) | https://www.ifrs.org/content/dam/ifrs/project/primary-financial-statements/ifrs-standard/projectsummary-ifrs18-april2024.pdf | pp. 2, 3, 6, 10, 14, 15 (to be confirmed; see item 10 below) | Why IFRS 18 was issued; overview of the three sets of requirements; summary of the IAS 7 changes | Partly verified: content confirmed, page numbers unconfirmed |
 | P8 | IASB press release, 9 April 2024, IFRS Foundation | https://www.ifrs.org/news-and-events/news/2024/04/new-ifrs-accounting-standard-will-aid-investor-analysis-of-companies-financial-performance/ | Web page | Why IFRS 18 was issued | Verified |
 | P9 | Basis for Conclusions on IFRS 18, IASB (copy hosted by the NZ External Reporting Board) | https://xrb.govt.nz/dmsdocument/5137 | BC1–BC12; BC414–BC418 | The IASB's reasoning; transition | Partly verified (located, not yet read in detail) |
 | P11 | Compilation of Agenda Decisions, Volume 14 (Nov 2025 – Apr 2026). IFRS Interpretations Committee / IFRS Foundation, May 2026 | https://www.ifrs.org/content/dam/ifrs/supporting-implementation/agenda-decisions/agenda-decision-compilations/compilation-agenda-decisions-vol-14-nov2025-april2026.pdf | p. 9 (the non-income taxes agenda decision is not included because the IASB deferred its decision in May 2026); p. 27 (scope of para 83) | WPPF/WWF classification is not yet settled; para 83 disclosure has no exceptions | Verified (via summary of the PDF) |
@@ -59,10 +59,14 @@ The IASB's own text of IFRS 18 is behind a free eIFRS login, which Claude cannot
 ## Unavailable, or needing further verification
 
 1. The IASB's own text of IFRS 18 (eIFRS login). The participant will try to download it into `sources/`. Until then, the EU reproduction is cited and the limitation disclosed.
-2. The exact wording of each paragraph quoted in the paper, to be re-checked before use, above all the para 56 condition for dividend income.
+2. The exact wording of each paragraph cited in the paper, to be re-checked before use. The para 56/58 condition on dividend income was resolved in Round 1. For paragraphs checked by extract, see item 9.
 3. The Gazette part and signatory of S.R.O. 2444(I)/2025.
 4. Non-income taxes agenda decision: added as P11. Its status after the IASB's deferral in May 2026 has not yet been confirmed.
-7. Early adoption in Pakistan: no early-adoption provision was found in the S.R.O., and no SECP or ICAP statement on it was found.
-8. Paper usage: Draft 1 of `paper/ifrs18-paper.md` (12 Dec 2026) cites P1–P4, P6–P8, P10 and P11. P5 and P9 are not yet cited.
 5. To be checked: ICAP Reports of the Boards 2026, for any later update.
-6. IAS 34 para 61: re-fetch if the paper relies on it.
+6. IAS 34 para 61: resolved in Round 2 (see item 9).
+7. Early adoption in Pakistan: no early-adoption provision was found in the S.R.O., and no SECP or ICAP statement on it was found.
+8. Paper usage: Draft 1 of `paper/ifrs18-paper.md` (12 Dec 2026) cites P1–P4, P6–P8, P10 and P11. P5 and P9 are not yet cited. Draft 2 cites P1–P5, P7, P10 and P11. P9 is still not cited.
+9. Round 2 (12 Dec 2026). Wording confirmed through short extracts of the EU text for IFRS 18 paras 24, 41(e), 69, 71, 78, 82(a), 117–119, 122, B25, C1–C5; IAS 7 paras 18(b), 33A, 34A, 64; IAS 34 paras 16A(m), 61. P5 status raised to Verified for paras 16A(m) and 61.
+10. P7 page numbers: two tool reads of the Project Summary gave different page numbers, and the workspace cannot reach ifrs.org directly (HTTP 403). Status lowered to Partly verified until the participant opens the PDF and confirms them.
+11. P1 has no page or paragraph numbers. It is cited as "operative para." and "proviso".
+12. P6 and P8 are no longer cited in Draft 2; their content is now cited to IFRS 18 C1 and P7.
